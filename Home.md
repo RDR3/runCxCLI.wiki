@@ -1,7 +1,7 @@
 ## runCxCLI 
 runCxCLI is a cross platform wrapper for the Checkmarx CLI plugin designed to return the exit code and error message after a scan. 
 
-### To use
+### Usage
 * Place the runCxCLI.jar file in the CxConsolePlugin-x.x.x folder on your system.
 * Call the jar with java -jar runCxCLI.jar followed by typical CLI parameters.
 * Example:
