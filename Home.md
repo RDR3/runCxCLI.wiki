@@ -10,4 +10,4 @@ java -jar runCxCLI.jar -CxServer <server> -CxUser <username> -CxPassword <passwo
 ```
 * Optional CLI parameters are supported as enumerated on https://checkmarx.atlassian.net/wiki/spaces/SD/pages/1297547309/CxSAST+CxOSA+Scan
 * For parameters with spaces, please enclose in double quotes for example -preset "High and Medium"
-* *Note* This wrapper was developed for use with CxSAST 9.x. It should work with prior versions. Limited testing has been done with version 8.9
+* **Note** This wrapper was developed for use with CxSAST 9.x. It should work with prior versions. Limited testing has been done with version 8.9 https://checkmarx.atlassian.net/wiki/spaces/SD/pages/914096139/CxSAST+CxOSA+Scan+v8.9.0
